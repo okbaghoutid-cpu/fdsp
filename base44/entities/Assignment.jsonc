@@ -1,0 +1,40 @@
+{
+  "name": "Assignment",
+  "type": "object",
+  "properties": {
+    "day_id": {
+      "type": "string"
+    },
+    "period_id": {
+      "type": "string"
+    },
+    "space_id": {
+      "type": "string"
+    },
+    "professor_id": {
+      "type": "string"
+    },
+    "source": {
+      "type": "string",
+      "enum": [
+        "auto",
+        "manual"
+      ],
+      "enumColors": [
+        "green",
+        "blue"
+      ],
+      "default": "auto"
+    },
+    "slot": {
+      "type": "number",
+      "default": 1
+    }
+  },
+  "required": [
+    "day_id",
+    "period_id",
+    "space_id",
+    "professor_id"
+  ]
+}

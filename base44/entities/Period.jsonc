@@ -1,0 +1,23 @@
+{
+  "name": "Period",
+  "type": "object",
+  "properties": {
+    "day_id": {
+      "type": "string"
+    },
+    "order": {
+      "type": "number",
+      "default": 1
+    },
+    "time": {
+      "type": "string"
+    },
+    "label": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "day_id",
+    "time"
+  ]
+}

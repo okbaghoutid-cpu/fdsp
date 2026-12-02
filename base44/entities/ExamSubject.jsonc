@@ -1,0 +1,34 @@
+{
+  "name": "ExamSubject",
+  "type": "object",
+  "properties": {
+    "day_id": {
+      "type": "string"
+    },
+    "subject_name": {
+      "type": "string"
+    },
+    "professor_id": {
+      "type": "string"
+    },
+    "professor_name": {
+      "type": "string"
+    },
+    "period_id": {
+      "type": "string"
+    },
+    "time": {
+      "type": "string"
+    },
+    "space_id": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "subject_name",
+    "day_id"
+  ]
+}

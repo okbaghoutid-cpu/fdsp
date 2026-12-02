@@ -1,0 +1,147 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* ألوان رسمية هادئة: أخضر داكن، أبيض، رمادي */
+    --background: 0 0% 100%;
+    --foreground: 158 25% 12%;
+    --card: 0 0% 100%;
+    --card-foreground: 158 25% 12%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 158 25% 12%;
+    --primary: 152 60% 20%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 150 20% 94%;
+    --secondary-foreground: 158 35% 18%;
+    --muted: 150 14% 96%;
+    --muted-foreground: 155 8% 40%;
+    --accent: 150 25% 92%;
+    --accent-foreground: 158 40% 18%;
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 150 12% 87%;
+    --input: 150 12% 84%;
+    --ring: 152 50% 32%;
+    --chart-1: 152 60% 30%;
+    --chart-2: 200 55% 45%;
+    --chart-3: 43 80% 50%;
+    --chart-4: 262 45% 55%;
+    --chart-5: 0 65% 55%;
+    --radius: 0.75rem;
+    --font-heading: "Cairo", ui-sans-serif, system-ui, sans-serif;
+    --font-body: "Cairo", "Segoe UI", ui-sans-serif, system-ui, sans-serif;
+    --font-display: "Cairo", ui-sans-serif, system-ui, sans-serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    --sidebar-background: 158 55% 15%;
+    --sidebar-foreground: 0 0% 98%;
+    --sidebar-primary: 150 45% 65%;
+    --sidebar-primary-foreground: 158 55% 12%;
+    --sidebar-accent: 158 45% 22%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 158 40% 24%;
+    --sidebar-ring: 150 45% 65%;
+  }
+
+  .dark {
+    --background: 158 30% 8%;
+    --foreground: 150 20% 96%;
+    --card: 158 25% 12%;
+    --card-foreground: 150 20% 96%;
+    --popover: 158 25% 12%;
+    --popover-foreground: 150 20% 96%;
+    --primary: 150 45% 55%;
+    --primary-foreground: 158 55% 10%;
+    --secondary: 158 20% 18%;
+    --secondary-foreground: 150 20% 96%;
+    --muted: 158 18% 18%;
+    --muted-foreground: 150 12% 70%;
+    --accent: 158 22% 22%;
+    --accent-foreground: 150 20% 96%;
+    --destructive: 0 60% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 158 18% 24%;
+    --input: 158 18% 24%;
+    --ring: 150 45% 55%;
+    --sidebar-background: 158 40% 10%;
+    --sidebar-foreground: 0 0% 96%;
+    --sidebar-primary: 150 45% 65%;
+    --sidebar-primary-foreground: 158 55% 10%;
+    --sidebar-accent: 158 35% 17%;
+    --sidebar-accent-foreground: 0 0% 100%;
+    --sidebar-border: 158 30% 20%;
+    --sidebar-ring: 150 45% 65%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+    letter-spacing: 0;
+  }
+
+  button,
+  a {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  ::selection {
+    background: #cfe6d9;
+    color: #0b3b2e;
+  }
+
+  input,
+  select,
+  textarea {
+    font-family: var(--font-body);
+  }
+}
+
+@layer utilities {
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+  }
+
+  * {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  article,
+  section,
+  tr {
+    break-inside: avoid;
+  }
+}

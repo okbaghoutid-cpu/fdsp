@@ -1,0 +1,39 @@
+{
+  "name": "Professor",
+  "type": "object",
+  "properties": {
+    "full_name": {
+      "type": "string"
+    },
+    "rank": {
+      "type": "string"
+    },
+    "department": {
+      "type": "string"
+    },
+    "available": {
+      "type": "boolean",
+      "default": true
+    },
+    "unavailable_periods": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "\u0623\u0631\u0642\u0627\u0645 \u0627\u0644\u0641\u062a\u0631\u0627\u062a \u063a\u064a\u0631 \u0627\u0644\u0645\u062a\u0627\u062d\u0629: 1\u060c 2\u060c 3"
+    },
+    "unavailable_dates": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "\u0623\u064a\u0627\u0645 \u0639\u062f\u0645 \u0627\u0644\u062a\u0648\u0641\u0631 \u0628\u0635\u064a\u063a\u0629 YYYY-MM-DD"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "full_name"
+  ]
+}

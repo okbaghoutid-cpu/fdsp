@@ -1,0 +1,33 @@
+{
+  "name": "Space",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string"
+    },
+    "type": {
+      "type": "string",
+      "enum": [
+        "amphi",
+        "room"
+      ],
+      "enumColors": [
+        "blue",
+        "green"
+      ],
+      "default": "room"
+    },
+    "active": {
+      "type": "boolean",
+      "default": true
+    },
+    "order": {
+      "type": "number",
+      "default": 0
+    }
+  },
+  "required": [
+    "name",
+    "type"
+  ]
+}
